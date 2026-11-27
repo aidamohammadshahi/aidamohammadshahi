@@ -1,5 +1,5 @@
 Hi! 
-I am a Machine Learning Developer with expertise in **Large Language Models (LLMs)**, **Retrieval-Augmented Generation (RAG)**, **Computer Vision**, and **efficient model training and deployment**, with a strong focus on **fairness** and **scalability**. A blend of research foundations and hands-on experience deploying models and pipelines across academic and industrial environments.
+I am a Machine Learning Developer with expertise in **Large Language Models (LLMs)**, **Retrieval-Augmented Generation (RAG)**, **Computer Vision**, and **efficient model training and deployment**. A blend of research foundations and hands-on experience deploying models and pipelines across academic and industrial environments.
 
 ## Areas of Expertise
 
